@@ -1,0 +1,6 @@
+{
+  "name": "Playlist Curator Monetization Dashboard",
+  "description": "Centralized, playful, and high-energy platform for playlist curators to manage submissions, escrow payouts, ad campaigns, AI bot anomaly detection, and label integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
